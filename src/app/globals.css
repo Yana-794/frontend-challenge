@@ -1,0 +1,34 @@
+@import '../styles/reset.css';
+@import '../styles/variables.css';
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--white-background);
+  color: var(--text-color-black); 
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 62px;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 32px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 15px;
+  }
+}

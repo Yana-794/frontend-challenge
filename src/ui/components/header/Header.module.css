@@ -1,0 +1,104 @@
+/* src/ui/layout/Header.module.css */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+  background-color: var(--bg-primary);
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 0 62px;
+}
+
+.navbar {
+  height: 100%;
+}
+
+.navMenu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  gap: 0; /* Отсутствие отступов между ссылками */
+}
+
+.navMenu li {
+  height: 100%;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--text-color-white);
+  height: 100%;
+  padding: 0 32px; 
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 150%;
+  letter-spacing: 0.02em;
+  text-align: center;
+  transition: all var(--transition-fast);
+  position: relative;
+  white-space: nowrap; 
+}
+
+.navLink:hover {
+  color: white;
+}
+
+.navLink.active {
+  color: white;
+  background-color: var(--primary-accent);
+}
+
+@media (max-width: 1024px) {
+  .header {
+    padding: 0 32px;
+  }
+  
+  .navLink {
+    padding: 0 24px; 
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    height: auto;
+    padding: 12px 20px;
+    gap: 12px;
+  }
+
+  .navbar {
+    width: 100%;
+  }
+
+  .navMenu {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .navLink {
+    padding: 0 20px; 
+    height: 48px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navLink {
+    padding: 0 16px; 
+    height: 40px;
+    font-size: 12px;
+  }
+  
+  .header {
+    padding: 10px 15px;
+  }
+}
