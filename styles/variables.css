@@ -1,0 +1,37 @@
+:root {
+  /* ==================== ЦВЕТА ==================== */
+  --primary: #2196f3;
+  --primary-accent: #1e88e5;
+  /* --secondary: #42A5F5; /input */
+  --like: #ff3a00;
+  --white-backround: #e5e5e5;
+
+  /* ==================== ГРАДИЕНТЫ ==================== */
+  --background-gradient: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0) 0%,
+    #fff 58.85%
+  );
+
+  /* ==================== ТЕНИ ==================== */
+  --shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+
+  /* ==================== ОТСТУПЫ ==================== */
+  --card-gap-top: 3.25rem;
+  /* 52px / 16 */
+  --card-gap-between: 3rem;
+  /* 48px / 16 */
+  --card-gap-bottom: 3rem;
+  /*  48px / 16 */
+  --card-gap-side: 3.875rem;
+  /*  62px / 16 */
+  --card-hover-increase: 0.125rem;
+  /*  2px / 16 (прирост ширины) */
+
+  /* ==================== ШРИФТЫ ==================== */
+  --font-family: "Roboto", sans-serif;
+
+  /* ==================== АНИМАЦИИ ==================== */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+}
