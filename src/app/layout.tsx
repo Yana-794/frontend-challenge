@@ -1,7 +1,6 @@
-// src/app/layout.tsx
 import type { Metadata } from 'next';
 import { Roboto } from 'next/font/google';
-// import ReduxProvider from '@/src/store/ReduxProvider';
+import {ReduxProvider} from '@/store/provider';
 import Header from '@/ui/components/header/header';
 import './globals.css';
 
@@ -24,12 +23,12 @@ export default function RootLayout({
   return (
     <html lang="ru" className={roboto.className}>
       <body>
-        {/* <ReduxProvider> */}
+        <ReduxProvider>
           <Header /> 
           <main className="container">
             {children}
           </main>
-        {/* </ReduxProvider> */}
+        </ReduxProvider>
       </body>
     </html>
   );
