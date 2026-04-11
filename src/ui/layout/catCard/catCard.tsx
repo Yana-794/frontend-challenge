@@ -4,17 +4,13 @@ import Image from "next/image";
 import styles from "./CatCard.module.css";
 import { Cat } from 'lucide-react';
 
-
 interface CatCardProps {
   id: string;
   url: string;
   isFavorite: boolean;
-  isHovered?: boolean;
   isAnimating?: boolean;
   hasError?: boolean;
   onFavoriteToggle: (id: string) => void;
-  onMouseEnter?: () => void;
-  onMouseLeave?: () => void;
   priority?: boolean;
 }
 
@@ -22,34 +18,23 @@ export const CatCard: React.FC<CatCardProps> = ({
   id,
   url,
   isFavorite,
-  isHovered = false,
   isAnimating = false,
   hasError = false,
   onFavoriteToggle,
-  onMouseEnter,
-  onMouseLeave,
   priority = false,
 }) => {
   if (hasError) {
     return (
-      <div
-        className={`${styles.card} ${isHovered ? styles.hovered : ""}`}
-        onMouseEnter={onMouseEnter}
-        onMouseLeave={onMouseLeave}
-      >
+      <div className={styles.card}>
         <div className={styles.errorPlaceholder}>
-           <Cat color="#0066ff"/>
+          <Cat color="#0066ff" size={48} />
         </div>
       </div>
     );
   }
 
   return (
-    <div
-      className={`${styles.card} ${isHovered ? styles.hovered : ""}`}
-      onMouseEnter={onMouseEnter}
-      onMouseLeave={onMouseLeave}
-    >
+    <div className={styles.card}>
       <div className={styles.imageWrapper}>
         <Image
           src={url}

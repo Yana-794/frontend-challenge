@@ -1,4 +1,3 @@
-// features/cats/components/CatCardContainer.tsx - КОНТЕЙНЕР с логикой
 'use client';
 
 import { useState } from 'react';
@@ -19,7 +18,6 @@ export const CatCardContainer: React.FC<CatCardContainerProps> = ({
   onFavoriteToggle,
   priority,
 }) => {
-  const [isHovered, setIsHovered] = useState(false);
   const [isAnimating, setIsAnimating] = useState(false);
   const [hasError] = useState(false);
 
@@ -34,12 +32,9 @@ export const CatCardContainer: React.FC<CatCardContainerProps> = ({
       id={id}
       url={url}
       isFavorite={isFavorite}
-      isHovered={isHovered}
       isAnimating={isAnimating}
       hasError={hasError}
       onFavoriteToggle={handleToggle}
-      onMouseEnter={() => setIsHovered(true)}
-      onMouseLeave={() => setIsHovered(false)}
       priority={priority}
     />
   );

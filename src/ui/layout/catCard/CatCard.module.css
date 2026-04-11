@@ -1,3 +1,5 @@
+@import './../../../styles/variables.css';
+
 .card {
   position: relative;
   width: 225px;
@@ -26,7 +28,16 @@
   object-fit: cover;
 }
 
-.card.hovered {
+.errorPlaceholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f0f0;
+}
+
+.card:hover {
   width: 256px;
   height: 256px;
   box-shadow: var(--shadow);
@@ -35,7 +46,7 @@
   margin: -15.5px;
 }
 
-.card.hovered .imageWrapper {
+.card:hover .imageWrapper {
   width: 225px;
   height: 225px;
 }
@@ -44,6 +55,7 @@
   position: absolute;
   bottom: 0;
   left: 0;
+  right: 0;
   width: 100%;
   height: 94px;
   background: var(--background-gradient);
@@ -51,9 +63,10 @@
   transition: opacity var(--transition-fast);
   pointer-events: none;
   z-index: 1;
+  border-radius: 0 0 12px 12px;
 }
 
-.card.hovered .gradientOverlay {
+.card:hover .gradientOverlay {
   opacity: 1;
 }
 
@@ -67,11 +80,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  background: transparent;
+  cursor: pointer;
+  z-index: 2;
   opacity: 0;
   transform: scale(0.8);
   transition: all var(--transition-fast);
-  cursor: pointer;
-  z-index: 2;
 }
 
 .card:hover .favoriteButton {
@@ -115,13 +129,13 @@
     height: 200px;
   }
   
-  .card.hovered {
+  .card:hover {
     width: 220px;
     height: 220px;
-    margin: -10px; 
+    margin: -10px;
   }
   
-  .card.hovered .imageWrapper {
+  .card:hover .imageWrapper {
     width: 200px;
     height: 200px;
   }
@@ -135,6 +149,11 @@
     height: 36px;
     bottom: 10px;
     right: 10px;
+  }
+  
+  .favoriteButton svg {
+    width: 30px;
+    height: 27px;
   }
 }
 
@@ -150,13 +169,13 @@
     height: 180px;
   }
   
-  .card.hovered {
+  .card:hover {
     width: 200px;
     height: 200px;
-    margin: -10px; 
+    margin: -10px;
   }
   
-  .card.hovered .imageWrapper {
+  .card:hover .imageWrapper {
     width: 180px;
     height: 180px;
   }
@@ -170,6 +189,11 @@
     height: 32px;
     bottom: 8px;
     right: 8px;
+  }
+  
+  .favoriteButton svg {
+    width: 26px;
+    height: 24px;
   }
 }
 
@@ -185,13 +209,13 @@
     height: 150px;
   }
   
-  .card.hovered {
+  .card:hover {
     width: 165px;
     height: 165px;
-    margin: -7.5px; /* (165-150)/2 = 7.5px */
+    margin: -7.5px;
   }
   
-  .card.hovered .imageWrapper {
+  .card:hover .imageWrapper {
     width: 150px;
     height: 150px;
   }
@@ -205,5 +229,10 @@
     height: 28px;
     bottom: 6px;
     right: 6px;
+  }
+  
+  .favoriteButton svg {
+    width: 22px;
+    height: 20px;
   }
 }

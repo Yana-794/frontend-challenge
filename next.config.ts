@@ -4,9 +4,10 @@ const nextConfig: NextConfig = {
   trailingSlash: false,
   poweredByHeader: false,
    output: "export",
-  basePath: "/frontend-challenge",
+    allowedDevOrigins: ['100.81.147.10'],
+  
+  basePath: "",
  images: {
-   unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',

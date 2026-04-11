@@ -32,7 +32,7 @@ export const CatGrid: React.FC<CatGridProps> = ({ cats, favorites, onFavoriteTog
             url={cat.url}
             isFavorite={favorites.some(fav => fav.image_id === cat.id)}
             onFavoriteToggle={() => onFavoriteToggle(cat.id, cat)}
-            priority={index < 6}
+            priority={index === 0}
           />
         ))}
       </div>
