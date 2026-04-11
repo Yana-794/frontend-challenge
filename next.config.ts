@@ -3,7 +3,10 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   trailingSlash: false,
   poweredByHeader: false,
+   output: "export",
+  basePath: "/frontend-challenge",
  images: {
+   unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
@@ -35,6 +38,7 @@ const nextConfig: NextConfig = {
    compiler: {
     removeConsole: process.env.NODE_ENV === 'production',
   },
+
 };
 
 export default nextConfig;
