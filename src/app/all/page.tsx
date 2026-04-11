@@ -1,11 +1,6 @@
-'use client'
-import React from 'react'
-import { CatCard } from '@/ui/layout/catCard/catCard'
-const AllCatsPage: React.FC = () => {
-  return (
-    <div>
-    </div>
-  )
-}
+'use client';
+import { AllCats } from '@/features/cats/ui/allCats';
 
-export default AllCatsPage
+export default function AllCatsPage() { 
+  return  <AllCats />; 
+}

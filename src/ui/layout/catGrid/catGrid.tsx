@@ -12,12 +12,22 @@ interface CatGridProps {
 }
 
 export const CatGrid: React.FC<CatGridProps> = ({ cats, favorites, onFavoriteToggle }) => {
+  const uniqueCats = React.useMemo(() => {
+    const seen = new Set();
+    return cats.filter(cat => {
+      if (seen.has(cat.id)) {
+        return false;
+      }
+      seen.add(cat.id);
+      return true;
+    });
+  }, [cats]);
   return (
     <div className={styles.gridContainer}>
       <div className={styles.catGrid}>
-        {cats.map((cat, index) => (
+        {uniqueCats.map((cat, index) => (
           <CatCard
-            key={cat.id}
+            key={`${cat.id}-${index}`}
             id={cat.id}
             url={cat.url}
             isFavorite={favorites.some(fav => fav.image_id === cat.id)}

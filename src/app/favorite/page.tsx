@@ -1,11 +1,6 @@
-import React from 'react'
+'use client';
+import { FavoriteCats } from '@/features/favorites/ui/favoriteCats';
 
-const FavoriteCatsPage: React.FC = () => {
-  return (
-    <div>
-      
-    </div>
-  )
+export default function FavoritePage() { 
+  return <FavoriteCats />; 
 }
-
-export default FavoriteCatsPage

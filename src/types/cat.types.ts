@@ -13,7 +13,3 @@ export interface Favorite {
   image?: CatImage;
 }
 
-export interface AddFavoriteResponse {
-  id: number;
-  message: string;
-}

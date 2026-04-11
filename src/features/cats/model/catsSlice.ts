@@ -1,5 +1,5 @@
-import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-import { CatImage } from '@/types/cat.types';
+import { createSlice, PayloadAction } from "@reduxjs/toolkit";
+import { CatImage } from "@/types/cat.types";
 
 interface CatsState {
   items: CatImage[];
@@ -18,10 +18,18 @@ const initialState: CatsState = {
 };
 
 const catsSlice = createSlice({
-  name: 'cats',
+  name: "cats",
   initialState,
   reducers: {
-    setCats: (state, action: PayloadAction<{ cats: CatImage[]; page: number; hasMore: boolean }>) => {
+    setCats: (
+      state,
+      action: PayloadAction<{
+        cats: CatImage[];
+        page: number;
+        hasMore: boolean;
+        append: boolean;
+      }>,
+    ) => {
       if (action.payload.page === 0) {
         state.items = action.payload.cats;
       } else {
@@ -45,5 +53,6 @@ const catsSlice = createSlice({
   },
 });
 
-export const { setCats, setCatsLoading, setCatsError, clearCats } = catsSlice.actions;
+export const { setCats, setCatsLoading, setCatsError, clearCats } =
+  catsSlice.actions;
 export default catsSlice.reducer;

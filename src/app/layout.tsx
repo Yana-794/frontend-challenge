@@ -21,7 +21,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="ru" className={roboto.className}>
+    <html lang="ru" className={roboto.className}  data-scroll-behavior="smooth" >
       <body>
         <ReduxProvider>
           <Header /> 

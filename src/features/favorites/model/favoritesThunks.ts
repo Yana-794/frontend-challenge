@@ -54,7 +54,8 @@ export const addToFavorites = createAsyncThunk(
           "x-api-key": API_KEY || "",
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({ image_id: imageId }),
+        body: JSON.stringify({ image_id: imageId,  sub_id: "your-user-id" }),
+        
       });
 
       if (!response.ok) {

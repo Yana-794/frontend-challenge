@@ -3,8 +3,8 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import React from 'react';
-import SearchInput from '@/ui/components/form-element/searchInput'
 import styles from './Header.module.css'; 
+
 const Header: React.FC = () => {
   const pathname = usePathname(); 
 
@@ -30,11 +30,7 @@ const Header: React.FC = () => {
           </li>
         </ul>
       </div>  
-      <div>
-        <SearchInput 
-          placeholder="Search"
-        />
-      </div>
+     
     </header>
   );
 };

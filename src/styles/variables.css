@@ -1,40 +1,29 @@
-:root {
-  /* ==================== ЦВЕТА ==================== */
-  --bg-primary: #2196f3;
-  --primary-accent: #1e88e5;
-  --bg-secondary: #42A5F5;
-  --like: #ff3a00;
---white-background: #e5e5e5;
-  --text-color-white-accent: #fff;
-   --text-color-white: rgba(255, 255, 255, 0.7);
-  --text-color-black: #000;
+  :root {
+    /* ==================== ЦВЕТА ==================== */
+    --bg-primary: #2196f3;
+    --primary-accent: #1e88e5;
+    --bg-secondary: #42A5F5;
+    --like: #ff3a00;
+  --white-background: #e5e5e5;
+    --text-color-white-accent: #fff;
+    --text-color-white: rgba(255, 255, 255, 0.7);
+    --text-color-black: #000;
 
-  /* ==================== ГРАДИЕНТЫ ==================== */
-  --background-gradient: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0) 0%,
-    #fff 58.85%
-  );
+    /* ==================== ГРАДИЕНТЫ ==================== */
+    --background-gradient: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0) 0%,
+      #fff 58.85%
+    );
 
-  /* ==================== ТЕНИ ==================== */
-  --shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    /* ==================== ТЕНИ ==================== */
+    --shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  
 
-  /* ==================== ОТСТУПЫ ==================== */
-  --card-gap-top: 3.25rem;
-  /* 52px / 16 */
-  --card-gap-between: 3rem;
-  /* 48px / 16 */
-  --card-gap-bottom: 3rem;
-  /*  48px / 16 */
-  --card-gap-side: 3.875rem;
-  /*  62px / 16 */
-  --card-hover-increase: 0.125rem;
-  /*  2px / 16 (прирост ширины) */
+    /* ==================== ШРИФТЫ ==================== */
+    --font-family: "Roboto", sans-serif;
 
-  /* ==================== ШРИФТЫ ==================== */
-  --font-family: "Roboto", sans-serif;
-
-  /* ==================== АНИМАЦИИ ==================== */
-  --transition-fast: 0.2s ease;
-  --transition-base: 0.3s ease;
-}
+    /* ==================== АНИМАЦИИ ==================== */
+    --transition-fast: 0.2s ease;
+    --transition-base: 0.3s ease;
+  }

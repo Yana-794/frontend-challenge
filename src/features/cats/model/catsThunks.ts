@@ -1,5 +1,5 @@
 import { createAsyncThunk } from "@reduxjs/toolkit";
-import { API_BASE_URL, API_KEY } from "@/constants/api";
+import { API_BASE_URL, API_KEY } from "@/constants/api"; 
 import { CatImage } from "@/types/cat.types";
 import { setCats, setCatsLoading, setCatsError } from "./catsSlice";
 
@@ -16,10 +16,10 @@ export const fetchCats = createAsyncThunk(
       const response = await fetch(
         `${API_BASE_URL}/images/search?limit=${limit}&page=${page}`,
         {
-          headers: {
-            "x-api-key": API_KEY || "",
-          },
-        },
+          headers: API_KEY ? {
+            "x-api-key": API_KEY,
+          } : {}, 
+        }
       );
 
       if (!response.ok) {
@@ -27,9 +27,12 @@ export const fetchCats = createAsyncThunk(
       }
 
       const data: CatImage[] = await response.json();
+      const uniqueData = data.filter((cat, index, self) => 
+        index === self.findIndex(c => c.id === cat.id)
+      );
       const hasMore = data.length === limit;
 
-      dispatch(setCats({ cats: data, page, hasMore }));
+      dispatch(setCats({ cats: uniqueData, page, hasMore, append: true }));
       return { cats: data, page, hasMore };
     } catch (error) {
       const errorMessage =

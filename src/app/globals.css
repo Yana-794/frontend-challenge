@@ -11,13 +11,14 @@ body {
 
 .container {
   max-width: 1440px;
-  margin: 0 auto;
+  margin: 0 auto;  
   padding: 0 62px;
+  width: 100%;    
 }
 
 @media (max-width: 1024px) {
   .container {
-    padding: 0 32px;
+    padding: 0 62px;
   }
 }
 
