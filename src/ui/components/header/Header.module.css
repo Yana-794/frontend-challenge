@@ -1,3 +1,5 @@
+@import './../../../styles/variables.css';
+
 .header {
   display: flex;
   justify-content: space-between;
@@ -55,6 +57,8 @@
   background-color: var(--primary-accent);
 }
 
+
+
 @media (max-width: 1024px) {
   .header {
     padding: 0 32px;
@@ -88,7 +92,11 @@
     font-size: 14px;
   }
 }
-
+.navLink:focus {
+  outline: none;
+  background-color: var(--primary-accent);
+  color: white;
+}
 @media (max-width: 480px) {
   .navLink {
     padding: 0 16px; 

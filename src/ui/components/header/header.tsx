@@ -1,12 +1,15 @@
 'use client';
 
 import Link from 'next/link';
-import { usePathname } from 'next/navigation';
+import { useSelectedLayoutSegment } from 'next/navigation';
 import React from 'react';
 import styles from './Header.module.css'; 
 
 const Header: React.FC = () => {
-  const pathname = usePathname(); 
+  const segment = useSelectedLayoutSegment();
+  
+  const isAllActive = segment === null || segment === 'all';
+  const isFavoriteActive = segment === 'favorite';
 
   return (
     <header className={styles.header}>
@@ -15,7 +18,7 @@ const Header: React.FC = () => {
           <li>
             <Link 
               href="/all" 
-              className={`${styles.navLink} ${pathname === '/all' ? styles.active : ''}`}
+              className={`${styles.navLink} ${isAllActive ? styles.active : ''}`}
             >
               <span>Все котики</span>
             </Link>
@@ -23,14 +26,13 @@ const Header: React.FC = () => {
           <li>
             <Link 
               href="/favorite" 
-              className={`${styles.navLink} ${pathname === '/favorite' ? styles.active : ''}`}
+              className={`${styles.navLink} ${isFavoriteActive ? styles.active : ''}`}
             >
               <span>Любимые котики</span>
             </Link>
           </li>
         </ul>
       </div>  
-     
     </header>
   );
 };
