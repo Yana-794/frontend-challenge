@@ -1,12 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  trailingSlash: false,
+  trailingSlash: true,
   poweredByHeader: false,
    output: "export",
     allowedDevOrigins: ['100.81.147.10'],
   
-  basePath: "",
+basePath: "/frontend-challenge",
  images: {
     remotePatterns: [
       {
